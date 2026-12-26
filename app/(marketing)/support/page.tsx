@@ -21,10 +21,8 @@ export default function SupportPage() {
 
       <h2>Email us</h2>
       <p>
-        <a href="mailto:support@rooted.app">support@rooted.app</a> — once the
-        domain is live. Until then, please DM on the social handles in the
-        footer, or email us at{' '}
-        <a href="mailto:manavj10@gmail.com">manavj10@gmail.com</a> with the
+        Write to{' '}
+        <a href="mailto:support@yantrava.com">support@yantrava.com</a> with the
         subject line starting <code>[Rooted]</code>.
       </p>
 
@@ -63,7 +61,7 @@ export default function SupportPage() {
       <h2>Business + press</h2>
       <p>
         For press or partnership enquiries, reach us at{' '}
-        <a href="mailto:manavj10@gmail.com">manavj10@gmail.com</a>.
+        <a href="mailto:support@yantrava.com">support@yantrava.com</a>.
       </p>
     </article>
   );
