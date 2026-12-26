@@ -53,8 +53,8 @@ export default function AccountDeletionPage() {
       <h3>Option B — By email</h3>
       <p>
         If you no longer have access to the app, email us at{' '}
-        <a href="mailto:support.rootedas@gmail.com">
-          support.rootedas@gmail.com
+        <a href="mailto:support@yantrava.com">
+          support@yantrava.com
         </a>{' '}
         from the email address registered to your Rooted account. Subject line:{' '}
         <em>"Account deletion request"</em>. We action requests within{' '}
@@ -148,8 +148,8 @@ export default function AccountDeletionPage() {
         We will email you when your deletion is complete (within 30 days for
         in-app, within 7 days for email requests). If you do not receive
         confirmation, please write to{' '}
-        <a href="mailto:support.rootedas@gmail.com">
-          support.rootedas@gmail.com
+        <a href="mailto:support@yantrava.com">
+          support@yantrava.com
         </a>
         .
       </p>
@@ -158,8 +158,8 @@ export default function AccountDeletionPage() {
       <p>
         For DPDP Act 2023 (India) and GDPR (EU) requests, our Data Protection
         contact is Manav Jain at{' '}
-        <a href="mailto:support.rootedas@gmail.com">
-          support.rootedas@gmail.com
+        <a href="mailto:support@yantrava.com">
+          support@yantrava.com
         </a>
         . We respond to verified requests within 30 days as required by law.
       </p>
